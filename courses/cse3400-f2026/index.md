@@ -8,6 +8,9 @@ Lecture slides (check HuskyCT for syllabus, assignments, announcements, etc.).
 
 | Week&emsp;&emsp;| Material           |
 |----------|--------------------|
+| Week 15 | Term project presentations on Tuesday, midterm test 2 on Thursday|
+| Week 14 | Slides: rest of lecture 11, [Lecture 12](./lecture12.pdf) |
+| Week 13 | Thanksgiving recess |
 | Week 12 | Slides: rest of Lecture 10, [Lecture 11](./lecture11.pdf), recitation on Thursday.
 | Week 11 | Slides: rest of Lecture 10.
 | Week 10 | Slides: rest of Lecture 9, [Lecture 10](./lecture10.pdf).
