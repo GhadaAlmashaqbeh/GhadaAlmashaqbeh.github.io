@@ -15,7 +15,7 @@ A selected set based on my current research interests. Check [here](https://scho
 
 <div style="font-family: 'Comic Sans MS'; font-size:17px; background-color:rgb(213, 216, 220);margin-bottom:6px;">Published</div> 
 
-* Hierarchical Functionality-oriented Layer-2 Scaling for Decentralized Resource Markets In _<span style="font-family: Georgia, serif; font-weight: 599">Journal of Systems Research 2026</span>_<br/>
+* Hierarchical Functionality-oriented Layer-2 Scaling for Decentralized Resource Markets. In _Journal of Systems Research 2026_<br/>
   <span style="color:grey; font-size:15px;">M. Najd and G. Almashaqbeh</span> &emsp; [PDF](https://escholarship.org/content/qt15v2q176/qt15v2q176.pdf)<br/>
 
 * When Does Being Selfish Pay Off? Temporal Composability and Profitability in Selfish Mining. In _<span style="font-family: Georgia, serif; font-weight: 599">AFT 2026</span>_<br/>
