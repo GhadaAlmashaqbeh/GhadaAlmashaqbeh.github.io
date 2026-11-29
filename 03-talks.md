@@ -12,7 +12,7 @@ permalink: /activities/
 **2025:** S&P - DEI Chair <br/>
 
 <div style="font-family: 'Comic Sans MS'; font-size:17px; background-color:rgb(213, 216, 220);margin-bottom:6px;">Program Committee Member</div>
-**2027:** Eurocrypt, S&P <br/>
+**2027:** CCS, Eurocrypt, S&P <br/>
 **2026:** S&P, CCS, Usenix Security, FC <br/>
 **2025:** CCS, PETS, EuroS&P, FC, AsiaCCS <br/>
 **2024:** CCS, PETS, EuroS&P, FC, ISC, NESD <br/>
